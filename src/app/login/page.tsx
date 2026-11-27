@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import { auth, devLoginEnabled, googleEnabled } from "@/auth";
 import { signInDev, signInWithGoogle } from "@/app/actions/auth";
 import { Brand } from "@/components/brand";
+import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
@@ -70,6 +71,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
             Join with your PIN
           </Link>
         </p>
+        <SiteFooter dark />
       </div>
     </main>
   );

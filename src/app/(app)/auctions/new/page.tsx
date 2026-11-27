@@ -121,7 +121,7 @@ export default function NewAuctionPage() {
           </CardHeader>
           <CardContent className="grid gap-4">
             <Field label="Auction name *">
-              <Input required maxLength={120} value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. NayaPay Tech Cricket Tournament 2026" autoFocus />
+              <Input required maxLength={120} value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. Premier Cricket League 2026" autoFocus />
             </Field>
             <Field label="Auction date">
               <Input type="date" value={date} onChange={(e) => setDate(e.target.value)} className="w-48" />

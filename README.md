@@ -1,6 +1,6 @@
 # Cricket Auction
 
-A full-stack platform for running cricket player auctions at office tournaments: a player and team library, configurable categories and budgets, **real-time bidding from captains' phones**, a projector display, drag-and-drop squads, and auctions you can reuse next season.
+A full-stack platform for running live cricket player auctions for any tournament — leagues, clubs, schools or company events: a player and team library, configurable categories and budgets, **real-time bidding from captains' phones**, a projector display, drag-and-drop squads, and auctions you can reuse next season.
 
 Three experiences:
 
@@ -112,7 +112,7 @@ Lot finalization doesn't depend on a server timer: every connected screen asks t
 
 ### MongoDB
 
-Atlas M0 is enough for office tournaments. Indexes are declared on the schemas and built automatically on startup. No replica set/transactions are required: consistency relies on atomic single-document compare-and-set and on budgets being derived from player assignments rather than stored counters.
+The Atlas free tier is enough for typical tournaments. Indexes are declared on the schemas and built automatically on startup. No replica set/transactions are required: consistency relies on atomic single-document compare-and-set and on budgets being derived from player assignments rather than stored counters.
 
 ## Project structure
 
@@ -141,3 +141,10 @@ scripts/                          seed + in-memory DB
 - Public endpoints (display, live state, tick) expose no PINs or private data.
 - Inputs are validated and sanitized with Zod; images are restricted to small data URLs or https URLs and served with `nosniff`.
 - Secrets live only in server environment variables; the only `NEXT_PUBLIC_` variable is the realtime provider name.
+
+## Copyright
+
+© 2026 Abdullah ([@Programmer-4-life](https://github.com/Programmer-4-life)). All rights reserved. See [LICENSE](LICENSE).
+
+Branding, author name and share-card text live in `src/lib/site.ts`.
+

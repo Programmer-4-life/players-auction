@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { Maximize, Minimize } from "lucide-react";
 import { BrandMark } from "@/components/brand";
 import { useCountdown, useLiveAuction } from "@/hooks/use-live-auction";
+import { SITE } from "@/lib/site";
 import { formatMoneyShort } from "@/lib/utils";
 import { ActivityFeed } from "./activity-feed";
 import { PlayerSpotlight } from "./player-spotlight";
@@ -83,7 +84,7 @@ export function DisplayScreen({ auctionId }: { auctionId: string }) {
       </main>
 
       <footer className="border-t border-arena-line px-6 py-2 text-center text-xs font-semibold uppercase tracking-[0.25em] text-white/35">
-        Captains bid at {origin}/join
+        Captains bid at {origin}/join · © {new Date().getFullYear()} {SITE.author}
       </footer>
       <ResultOverlay snapshot={snapshot} />
     </div>

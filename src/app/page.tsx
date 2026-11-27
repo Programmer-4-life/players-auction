@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import { Gavel, MonitorPlay, Smartphone, Users } from "lucide-react";
 import { auth } from "@/auth";
 import { Brand } from "@/components/brand";
+import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 
 export default async function Home() {
@@ -31,7 +32,7 @@ export default async function Home() {
       </header>
 
       <section className="mx-auto max-w-6xl px-4 pb-20 pt-12 sm:px-6 sm:pt-20">
-        <p className="text-sm font-bold uppercase tracking-[0.3em] text-gold">Office tournaments, done properly</p>
+        <p className="text-sm font-bold uppercase tracking-[0.3em] text-gold">For leagues, clubs, schools & company tournaments</p>
         <h1 className="mt-4 max-w-4xl font-display text-5xl font-extrabold uppercase leading-[0.95] tracking-tight sm:text-7xl">
           Run your cricket player auction <span className="text-gold">live</span>.
         </h1>
@@ -57,6 +58,7 @@ export default async function Home() {
           ))}
         </div>
       </section>
+      <SiteFooter dark className="border-t border-white/10" />
     </main>
   );
 }

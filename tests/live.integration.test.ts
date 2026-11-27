@@ -44,7 +44,7 @@ async function setup(overrides: Partial<typeof baseSettings> = {}) {
     { owner: ownerId, name: "Gold Keeper", role: "Wicketkeeper", category: "Gold", basePrice: 8_000 },
   ]);
   const auction = await createAuction(ownerId, {
-    name: "NayaPay Tech Cricket Tournament 2026",
+    name: "Premier Cricket League 2026",
     description: "",
     date: null,
     settings: { ...baseSettings, ...overrides },

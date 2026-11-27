@@ -2,7 +2,7 @@
   "name": "cricket-auction",
   "version": "1.0.0",
   "private": true,
-  "description": "Cricket player auction management platform: players, teams, live real-time bidding, squads and reusable auctions.",
+  "description": "Live cricket player auction platform for any tournament: players, teams, budgets, real-time bidding, squads and reusable auctions.",
   "scripts": {
     "dev": "tsx watch --clear-screen=false --ignore ./.next/** server.ts",
     "dev:next": "next dev",
@@ -64,5 +64,7 @@
     "tsx": "^4.23.15",
     "zod": "^4.6.7",
     "zustand": "^5.1.0"
-  }
+  },
+  "author": "Abdullah (https://github.com/Programmer-4-life)",
+  "license": "UNLICENSED"
 }

@@ -7,6 +7,7 @@ import { useTheme } from "next-themes";
 import { Gavel, LayoutDashboard, LogOut, Menu, Moon, Sun, Tags, UserRound, Users, X } from "lucide-react";
 import { signOutAction } from "@/app/actions/auth";
 import { Brand } from "@/components/brand";
+import { SiteFooter } from "@/components/site-footer";
 import { Avatar } from "@/components/common/avatar";
 import { Button } from "@/components/ui/button";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
@@ -129,6 +130,7 @@ export function AppShell({ user, children }: { user: { name: string; email: stri
           </div>
         </header>
         <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6 sm:py-8">{children}</main>
+        <SiteFooter className="border-t" />
       </div>
     </div>
   );

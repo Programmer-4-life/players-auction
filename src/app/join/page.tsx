@@ -6,6 +6,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { ArrowRight, KeyRound } from "lucide-react";
 import { toast } from "sonner";
 import { Brand } from "@/components/brand";
+import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import { api, errorMessage } from "@/lib/api-client";
 
@@ -71,6 +72,7 @@ export default function JoinPage() {
           <JoinForm />
         </Suspense>
         <p className="mt-6 text-center text-xs text-white/40">No account needed. Your PIN only works for your team.</p>
+        <SiteFooter dark />
       </div>
     </main>
   );

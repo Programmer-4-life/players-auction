@@ -28,7 +28,7 @@ async function main() {
   const user = await upsertUser({ email, name: email.split("@")[0], image: null, provider: "seed" });
   const owner = user._id.toString();
 
-  if (await Auction.exists({ owner, name: "Office Premier League 2026" })) {
+  if (await Auction.exists({ owner, name: "Premier Cricket League 2026" })) {
     console.log("Demo data already present — nothing to do.");
     await mongoose.disconnect();
     return;
@@ -61,7 +61,7 @@ async function main() {
   ]);
 
   const auction = await createAuction(owner, {
-    name: "Office Premier League 2026",
+    name: "Premier Cricket League 2026",
     description: "Demo auction created by the seed script.",
     date: new Date(),
     settings: {
