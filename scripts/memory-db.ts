@@ -3,7 +3,7 @@
  *   npm run db:memory      → mongodb://127.0.0.1:27017/cricket-auction
  * Data lives only while this process runs. Use Atlas or a real mongod for anything you want to keep.
  */
-import { MongoMemoryServer } from "mongodb-memory-server";
+import { MongoMemoryServer } from "mongodb-memory-server-core";
 
 async function main() {
   const port = Number(process.env.MEMORY_DB_PORT ?? 27017);

@@ -13,7 +13,8 @@ const dev = process.env.NODE_ENV !== "production";
 loadEnvConfig(process.cwd(), dev);
 
 const port = Number(process.env.PORT ?? 3000);
-const hostname = process.env.HOSTNAME ?? "0.0.0.0";
+// Don't use HOSTNAME: Linux hosts (Render, Docker) set it to the container name, which breaks binding.
+const hostname = process.env.BIND_HOST ?? "0.0.0.0";
 
 async function main() {
   const app = next({ dev, hostname, port });

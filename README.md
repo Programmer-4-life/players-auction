@@ -98,7 +98,7 @@ npm ci && npm run build
 NODE_ENV=production npm start
 ```
 
-Set the environment variables above (`AUTH_URL`, `AUTH_TRUST_HOST=true`, Google redirect URI for your domain). Run **one instance** (the bid rate limiter and expiry timer are in-process; correctness does not depend on them, but rate limiting would be per-instance).
+Set the environment variables above (`AUTH_URL`, `AUTH_TRUST_HOST=true`, Google redirect URI for your domain). Do **not** set `NODE_ENV` or `PORT` in the host's dashboard: the build needs dev dependencies (Tailwind, TypeScript), `npm start` sets production mode itself, and hosts like Render inject `PORT`. The server always binds `0.0.0.0` (override with `BIND_HOST`). Run **one instance** (the bid rate limiter and expiry timer are in-process; correctness does not depend on them, but rate limiting would be per-instance).
 
 ### Option B — Vercel (serverless)
 
