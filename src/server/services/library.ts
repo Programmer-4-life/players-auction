@@ -93,7 +93,8 @@ export interface PlayerQuery {
 const escapeRegex = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 export async function listPlayers(ownerId: string, query: PlayerQuery): Promise<Paginated<PlayerDTO>> {
-  const filter: FilterQuery<IPlayer> = { owner: ownerId };
+  // Must be an ObjectId: aggregation $match does not cast strings like find() does.
+  const filter: FilterQuery<IPlayer> = { owner: toObjectId(ownerId) };
   if (query.q) filter.name = { $regex: escapeRegex(query.q.slice(0, 80)), $options: "i" };
   if (query.role) filter.role = query.role;
   if (query.category) filter.category = query.category;
